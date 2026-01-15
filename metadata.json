@@ -1,0 +1,5 @@
+{
+  "name": "SmartExam AI - Educational Platform",
+  "description": "An AI-powered educational platform where students generate exercises using Gemini, teachers curate them into a central repository, and custom exams are generated for each student with unique Flutter-inspired tracking codes.",
+  "requestFramePermissions": []
+}
